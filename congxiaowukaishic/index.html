@@ -1,0 +1,807 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>从小舞开始c斗罗_斗罗大陆小舞角色解析_斗罗IP同人创作指南</title>
+<meta name="description" content="从小舞开始c斗罗，深度解析斗罗大陆小舞角色魅力、成长线与同人创作思路，梳理斗罗IP世界观、经典名场面与角色精神，为爱好者提供创作与解读指南。">
+<meta name="keywords" content="从小舞开始c斗罗,斗罗大陆小舞,斗罗同人创作,斗罗角色解析">
+<meta name="author" content="星岚斗罗研习社">
+<meta property="og:title" content="从小舞开始c斗罗_斗罗大陆小舞角色解析">
+<meta property="og:description" content="从角色小舞出发，解读斗罗大陆的人物脉络、名场面与同人创作方法。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --main:#3a6df0;
+  --main-deep:#24409c;
+  --accent:#e8598b;
+  --accent-soft:#fbe4ee;
+  --ink:#1b2436;
+  --ink-soft:#4a5568;
+  --line:#dde4f2;
+  --bg:#f4f7fd;
+  --card:#ffffff;
+  --ok:#2f9e6b;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(36,64,156,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--main-deep);text-decoration:none}
+a:hover,a:focus{color:var(--accent);outline:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--main);color:#fff;padding:.6rem 1rem;z-index:99;border-radius:0 0 8px 0}
+.skip:focus{left:0;color:#fff}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--main-deep)}
+.logo .mark{
+  width:36px;height:36px;border-radius:11px;
+  background:linear-gradient(135deg,var(--main),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1rem;
+}
+nav.main ul{list-style:none;display:flex;gap:1.4rem;align-items:center}
+nav.main a{font-size:.94rem;color:var(--ink-soft);font-weight:600;padding:.3rem 0;border-bottom:2px solid transparent}
+nav.main a:hover,nav.main a:focus{border-color:var(--accent);color:var(--main-deep)}
+.burger{display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.5rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--main-deep)}
+.searchbox{display:flex;align-items:center;gap:.4rem;background:var(--bg);border:1px solid var(--line);border-radius:30px;padding:.32rem .32rem .32rem .9rem}
+.searchbox input{border:none;background:transparent;font-size:.9rem;width:9.5rem;color:var(--ink)}
+.searchbox input:focus{outline:none}
+.searchbox button{border:none;background:var(--main);color:#fff;border-radius:30px;padding:.35rem .85rem;font-size:.85rem;cursor:pointer;font-weight:600}
+.searchbox button:hover{background:var(--main-deep)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#1e2d63 0%,#3a6df0 55%,#7c5be0 100%);
+  color:#fff;padding:4.2rem 0 4.6rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-10vw;top:-8vw;width:44vw;height:44vw;
+  background:radial-gradient(circle,rgba(232,89,139,.55),transparent 62%);
+  border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.3;letter-spacing:.5px;margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:#ffd7e6}
+.hero p.lead{font-size:1rem;color:#e2e9ff;max-width:36rem;margin-bottom:1.6rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:30px;
+  padding:.68rem 1.5rem;font-size:.95rem;font-weight:700;cursor:pointer;border:2px solid transparent;
+  transition:transform .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#d9457a;color:#fff;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:0 22px 50px rgba(10,20,60,.45);aspect-ratio:4/3;object-fit:cover;border:4px solid rgba(255,255,255,.18)}
+.hero-figure figcaption{font-size:.82rem;color:#cfd9ff;margin-top:.6rem;text-align:right}
+.hero-stats{display:flex;gap:1.8rem;margin-top:1.9rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#ffd7e6}
+.hero-stats div span{font-size:.82rem;color:#cfd9ff}
+
+/* sections */
+section{padding:3.6rem 0}
+section.alt{background:#fff}
+.sec-head{max-width:46rem;margin-bottom:2rem}
+.sec-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;
+  color:var(--main-deep);background:#e4ecff;padding:.22rem .8rem;border-radius:20px;margin-bottom:.7rem;
+}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--ink);letter-spacing:.3px;margin-bottom:.6rem}
+.sec-head p{color:var(--ink-soft);font-size:.96rem}
+
+/* cards grid */
+.grid{display:grid;gap:1.4rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(36,64,156,.16);border-color:#c3d3ff}
+.card h3{font-size:1.08rem;color:var(--main-deep);margin-bottom:.55rem}
+.card p{font-size:.92rem;color:var(--ink-soft)}
+.card .tagline{font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:1px;margin-bottom:.4rem}
+.card-media img{aspect-ratio:16/10;object-fit:cover;border-radius:12px;margin-bottom:1rem}
+.card-foot{margin-top:auto;padding-top:1rem;display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;font-size:.82rem;color:#8492ab}
+.icon-btn{
+  border:1px solid var(--line);background:var(--card);border-radius:20px;
+  padding:.28rem .8rem;font-size:.8rem;cursor:pointer;color:var(--ink-soft);
+  font-weight:600;transition:all .2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.icon-btn:hover{border-color:var(--main);color:var(--main)}
+.icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#c22b63}
+.icon-btn.saved{background:#e4ecff;border-color:var(--main);color:var(--main-deep)}
+
+/* filter */
+.filter-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:30px;padding:.4rem 1.1rem;
+  font-size:.86rem;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--main);color:var(--main)}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff}
+.no-result{display:none;color:var(--ink-soft);font-size:.9rem;padding:1rem 0}
+.no-result.show{display:block}
+
+/* timeline */
+.timeline{list-style:none;position:relative;padding-left:1.6rem;max-width:52rem}
+.timeline::before{content:"";position:absolute;left:5px;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--main),var(--accent))}
+.timeline li{position:relative;margin-bottom:1.4rem}
+.timeline li::before{content:"";position:absolute;left:-1.55rem;top:.45rem;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--main)}
+.timeline h4{font-size:1rem;color:var(--main-deep);margin-bottom:.2rem}
+.timeline p{font-size:.9rem;color:var(--ink-soft)}
+
+/* quotes */
+.quote-band{background:linear-gradient(120deg,#24409c,#3a6df0);color:#fff;border-radius:22px;padding:2.4rem;position:relative;overflow:hidden}
+.quote-band::after{content:"";position:absolute;left:-3rem;bottom:-4rem;width:14rem;height:14rem;border-radius:50%;background:rgba(232,89,139,.35)}
+.quote-band blockquote{font-size:1.12rem;font-weight:600;line-height:1.8;position:relative;z-index:2;max-width:52rem}
+.quote-band cite{display:block;margin-top:1rem;font-size:.86rem;color:#cfd9ff;font-style:normal;position:relative;z-index:2}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:.97rem;font-weight:700;color:var(--main-deep);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q .sign{flex-shrink:0;color:var(--accent);font-size:1.1rem;transition:transform .25s}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;font-size:.9rem;color:var(--ink-soft)}
+
+/* footer */
+footer.site{background:#16203c;color:#b9c4dd;padding:3rem 0 2rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+footer.site h4{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+footer.site ul{list-style:none}
+footer.site li{margin-bottom:.4rem}
+footer.site a{color:#b9c4dd}
+footer.site a:hover{color:#ffd7e6}
+.foot-bottom{border-top:1px solid #2a3658;padding-top:1.3rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8b98b8}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.4rem;border-radius:30px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .3s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.overlay{
+  position:fixed;inset:0;background:rgba(16,24,44,.6);display:grid;place-items:center;
+  padding:1.2rem;z-index:180;opacity:0;pointer-events:none;transition:opacity .25s;
+}
+.overlay.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:18px;padding:1.8rem;max-width:420px;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);transform:translateY(12px);transition:transform .25s;
+}
+.overlay.show .modal{transform:none}
+.modal h3{color:var(--main-deep);margin-bottom:.7rem;font-size:1.15rem}
+.modal p{font-size:.9rem;color:var(--ink-soft);margin-bottom:1.2rem}
+.modal .close-row{display:flex;justify-content:flex-end;gap:.6rem}
+.btn-sm{padding:.45rem 1.1rem;font-size:.86rem;border-radius:24px}
+.btn-solid{background:var(--main);color:#fff;border:none;cursor:pointer;font-weight:700}
+.btn-solid:hover{background:var(--main-deep);color:#fff}
+.btn-line{background:#fff;border:1px solid var(--line);color:var(--ink-soft);cursor:pointer;font-weight:600;border-radius:24px}
+.btn-line:hover{border-color:var(--main);color:var(--main)}
+
+/* back to top */
+.top-btn{
+  position:fixed;right:1.4rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--main);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(36,64,156,.4);opacity:0;pointer-events:none;transition:all .3s;z-index:100;
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{background:var(--accent)}
+
+/* misc */
+.note{font-size:.82rem;color:#8492ab;margin-top:.8rem}
+.divider{height:1px;background:var(--line);margin:2rem 0}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:start}
+.two-col p{font-size:.95rem;color:var(--ink-soft);margin-bottom:1rem}
+.checklist{list-style:none}
+.checklist li{position:relative;padding-left:1.5rem;font-size:.93rem;color:var(--ink-soft);margin-bottom:.6rem}
+.checklist li::before{content:"◆";position:absolute;left:0;color:var(--accent);font-size:.75rem;top:.28rem}
+
+@media (max-width:1024px){
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{max-width:560px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:inline-block}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:1rem 4vw 1.2rem;
+    box-shadow:0 16px 28px rgba(36,64,156,.12);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;align-items:flex-start;gap:.9rem}
+  .searchbox{display:none}
+  .g3,.g2,.two-col{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .hero{padding:2.8rem 0 3.2rem}
+  .hero-stats{gap:1.2rem}
+  .foot-grid{grid-template-columns:1fr}
+  .quote-band{padding:1.6rem}
+  .bar{gap:.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="从小舞开始c斗罗首页">
+      <span class="mark" aria-hidden="true">舞</span>
+      <span>从小舞开始c斗罗</span>
+    </a>
+    <nav class="main" id="navMain" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">角色起点</a></li>
+        <li><a href="#growth">成长脉络</a></li>
+        <li><a href="#scenes">名场面</a></li>
+        <li><a href="#create">创作方法</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+    <form class="searchbox" role="search" id="searchForm" aria-label="站内搜索">
+      <label for="siteSearch" class="skip">搜索</label>
+      <input id="siteSearch" type="search" placeholder="搜索角色 · 名场面 · 创作">
+      <button type="submit">搜索</button>
+    </form>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navMain" aria-label="展开或收起导航">☰</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">从<em>小舞</em>开始c斗罗：一次关于角色、羁绊与再创作的旅程</h1>
+        <p class="lead">以斗罗大陆里的柔骨兔魂师小舞为起点，重新认识这部作品的少年气、成长线与情感底色。我们把视角放在角色本身，也放在每一个想要动笔、想要二创、想要读懂她的人身上。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#growth">阅读成长脉络</a>
+          <a class="btn btn-ghost" href="#create">查看创作方法</a>
+        </div>
+        <div class="hero-stats" aria-label="内容概览">
+          <div><strong>6</strong><span>主题板块</span></div>
+          <div><strong>12</strong><span>名场面索引</span></div>
+          <div><strong>2026</strong><span>持续更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=70" alt="从小舞开始c斗罗：暮色下的星斗大森林意象图，呼应小舞与斗罗大陆的奇幻世界观" width="900" height="675" loading="eager">
+        <figcaption>从小舞开始c斗罗 · 星斗大森林意象</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">角色起点</span>
+        <h2 id="introTitle">为什么偏偏是“从小舞开始c斗罗”</h2>
+        <p>任何一部大体量作品，都需要一个足够鲜明的入口。小舞之于斗罗大陆，不只是女主角，更是一条把少年热血、族群秘密与柔软情感串起来的线。很多人第一次动笔写同人，落点也在她身上。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <p class="tagline">ENTRY 01</p>
+          <h3>她让世界观有了温度</h3>
+          <p>魂师、魂环、魂技构成的是硬骨架，而小舞用她的顽皮、真诚与守护，让这套设定有了可以共情的软边。以她为切口，读者能更快走进斗罗的世界规则。</p>
+          <div class="card-foot"><span>约 220 字</span><button class="icon-btn likeBtn" type="button" data-count="86">♡ 喜欢 <b>86</b></button></div>
+        </article>
+        <article class="card">
+          <p class="tagline">ENTRY 02</p>
+          <h3>柔骨兔的设定张力</h3>
+          <p>本体为十万年柔骨兔、擅长近身柔技与瞬移，这种敏捷型战斗风格在群像中辨识度极高。写她的战斗，节奏天然轻快，适合展开动作场面与默契配合。</p>
+          <div class="card-foot"><span>约 200 字</span><button class="icon-btn likeBtn" type="button" data-count="74">♡ 喜欢 <b>74</b></button></div>
+        </article>
+        <article class="card">
+          <p class="tagline">ENTRY 03</p>
+          <h3>情感线的稳定支点</h3>
+          <p>她与伙伴之间“从小一起长大再并肩”的关系结构，是斗罗大陆最动人的部分。创作者只要抓住这条线，人物的每次选择都会显得有来处、有去处。</p>
+          <div class="card-foot"><span>约 210 字</span><button class="icon-btn likeBtn" type="button" data-count="93">♡ 喜欢 <b>93</b></button></div>
+        </article>
+      </div>
+      <div class="divider" aria-hidden="true"></div>
+      <div class="two-col">
+        <div>
+          <h3 style="color:var(--main-deep);margin-bottom:.8rem">从角色出发，再回头看整个斗罗宇宙</h3>
+          <p>“从小舞开始c斗罗”并不是一句简单的口号，而是一种阅读顺序。先理解一个人物为何这样说话、这样战斗、这样倔强，再去理解她身后的族群、师门与大陆格局，很多原本零散的设定就会自动归位。</p>
+          <p>对同人写作者来说，这个起点同样友好。小舞身上同时具备热闹与安静：热闹在她的招式与斗嘴上，安静在她对来处的隐瞒与对去处的犹豫。两端都留了位置，创作就能自然生长。</p>
+          <p>我们在这份内容里，把她拆成可观察的几个侧面：战斗方式、语言习惯、关系网络、关键抉择。它们既是解读素材，也是二创时可以直接调用的写作锚点。</p>
+        </div>
+        <div>
+          <h3 style="color:var(--main-deep);margin-bottom:.8rem">三个可以直接拿来用的观察角度</h3>
+          <ul class="checklist">
+            <li><strong>速度感：</strong>她的强项是贴身与瞬移，写作时把长句拆短，让节奏跟上脚步。</li>
+            <li><strong>反差感：</strong>日常活泼与关键时刻的沉静，是最容易被记住的性格切面。</li>
+            <li><strong>归属感：</strong>她始终在回答“我属于哪里”，这是角色弧光的核心问题。</li>
+            <li><strong>伙伴感：</strong>群像戏里她的作用是黏合剂，用她串起其他人的动机。</li>
+          </ul>
+          <p class="note">以上观察基于公开作品内容的解读与再组织，用于创作参考。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="growth" aria-labelledby="growthTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">成长脉络</span>
+        <h2 id="growthTitle">一条从森林走向人群的成长线</h2>
+        <p>如果从小舞开始c斗罗，最值得梳理的就是她的成长弧。下面按阶段整理了角色在不同时期的关注重点，方便读者与创作者快速定位素材。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <h4>阶段一 · 森林里的本能</h4>
+          <p>作为魂兽化形的存在，她最初的行为逻辑是同类间的依恋与自我保护。这一段适合写环境、写野性，也适合写她对“人类世界”的陌生与好奇。</p>
+        </li>
+        <li>
+          <h4>阶段二 · 学院里的靠近</h4>
+          <p>进入学院之后，她从单打独斗的生存者，变成需要配合的伙伴。学习如何信任他人，如何把自己的节奏交给团队，是这段最值得书写的心理变化。</p>
+        </li>
+        <li>
+          <h4>阶段三 · 并肩中的确立</h4>
+          <p>并肩作战让她的价值被反复确认：速度、判断、掩护、补位。她不再只是被保护的一方，而是能主动为伙伴创造机会的人。</p>
+        </li>
+        <li>
+          <h4>阶段四 · 身份的重量</h4>
+          <p>当隐藏的来处逐渐浮出水面，角色的矛盾集中爆发。此时的她需要在族群与朋友之间做出选择，也是整个角色弧光最锋利的地方。</p>
+        </li>
+        <li>
+          <h4>阶段五 · 归来的意义</h4>
+          <p>历经失去与重逢之后，她的坚定不再来自本能，而是来自选择。创作者可以在这里写收束、写成长，也写那个终于能坦然说出名字的她。</p>
+        </li>
+      </ol>
+      <div class="quote-band" style="margin-top:2rem">
+        <blockquote>“从<strong>小舞</strong>开始c斗罗，你会发现，斗罗大陆真正动人的，从来不是魂环有多亮，而是有人愿意在漫长岁月里一直记得你。”</blockquote>
+        <cite>—— 星岚斗罗研习社 · 角色手记</cite>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes" aria-labelledby="scenesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">名场面</span>
+        <h2 id="scenesTitle">按标签检索她留下的高光片段</h2>
+        <p>把那些被反复讨论的场景归档，用标签快速筛选。每个卡片都留了喜欢与收藏，方便你标记自己的写作参考。</p>
+      </div>
+      <div class="filter-row" role="group" aria-label="名场面标签筛选">
+        <button class="chip active" type="button" data-tag="all">全部</button>
+        <button class="chip" type="button" data-tag="battle">战斗</button>
+        <button class="chip" type="button" data-tag="emotion">情感</button>
+        <button class="chip" type="button" data-tag="identity">身份</button>
+        <button class="chip" type="button" data-tag="team">伙伴</button>
+      </div>
+      <div class="grid g3" id="sceneGrid">
+        <article class="card scene-card" data-tag="battle team">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1547036967-23d11aacaee0?auto=format&fit=crop&w=700&q=65" alt="从小舞开始c斗罗：近身战斗意象，对应小舞柔技与瞬移的战斗风格" width="700" height="438" loading="lazy">
+          </div>
+          <h3>贴身瞬移的默契配合</h3>
+          <p>高速位移与补位构成她的招牌打斗节奏。写这类场面时，把镜头交给脚步与呼吸，比堆砌招式名更有效。</p>
+          <div class="card-foot">
+            <button class="icon-btn likeBtn" type="button" data-count="128">♡ 喜欢 <b>128</b></button>
+            <button class="icon-btn saveBtn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card scene-card" data-tag="emotion team">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516589091380-5d8e87df6999?auto=format&fit=crop&w=700&q=65" alt="从小舞开始c斗罗：并肩而立的少年伙伴意象，呼应小舞与同伴的情感羁绊" width="700" height="438" loading="lazy">
+          </div>
+          <h3>并肩时的沉默与信任</h3>
+          <p>真正亲密的伙伴，经常不需要台词。用动作、站位和眼神去写她的在意，比直接抒情更克制也更有力。</p>
+          <div class="card-foot">
+            <button class="icon-btn likeBtn" type="button" data-count="156">♡ 喜欢 <b>156</b></button>
+            <button class="icon-btn saveBtn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card scene-card" data-tag="identity emotion">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=65" alt="从小舞开始c斗罗：林间光影意象，对应小舞魂兽出身与身份揭晓的关键节点" width="700" height="438" loading="lazy">
+          </div>
+          <h3>身份揭晓的那一刻</h3>
+          <p>秘密被说破时，她的第一反应不是辩解，而是看向身边人。这个细节决定了整段戏的情绪重心。</p>
+          <div class="card-foot">
+            <button class="icon-btn likeBtn" type="button" data-count="204">♡ 喜欢 <b>204</b></button>
+            <button class="icon-btn saveBtn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card scene-card" data-tag="battle">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=65" alt="从小舞开始c斗罗：暮色山林意象，呼应魂师对决与魂环争夺的紧张氛围" width="700" height="438" loading="lazy">
+          </div>
+          <h3>魂环争夺中的临场判断</h3>
+          <p>她的战斗魅力在于快与准。写这段时，先想清楚她三秒内会做什么，再把动作倒推成文字。</p>
+          <div class="card-foot">
+            <button class="icon-btn likeBtn" type="button" data-count="97">♡ 喜欢 <b>97</b></button>
+            <button class="icon-btn saveBtn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card scene-card" data-tag="emotion identity">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=700&q=65" alt="从小舞开始c斗罗：森林深处光线意象，对应小舞回望来处与族群秘密的情节" width="700" height="438" loading="lazy">
+          </div>
+          <h3>回望来处的那一瞬</h3>
+          <p>她始终被两个世界拉扯。写她停下脚步回头的时候，就是角色内心最诚实的时刻。</p>
+          <div class="card-foot">
+            <button class="icon-btn likeBtn" type="button" data-count="141">♡ 喜欢 <b>141</b></button>
+            <button class="icon-btn saveBtn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card scene-card" data-tag="team battle">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?auto=format&fit=crop&w=700&q=65" alt="从小舞开始c斗罗：花与光意象，象征小舞柔骨兔一脉与团队协作的温度" width="700" height="438" loading="lazy">
+          </div>
+          <h3>团队阵型里的关键一环</h3>
+          <p>群像写作常见的问题是谁都不突出。以小舞为坐标去写配合，能让每个人的功能都被看见。</p>
+          <div class="card-foot">
+            <button class="icon-btn likeBtn" type="button" data-count="113">♡ 喜欢 <b>113</b></button>
+            <button class="icon-btn saveBtn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">当前标签下暂无片段，试试切换到“全部”。</p>
+    </div>
+  </section>
+
+  <section class="alt" id="create" aria-labelledby="createTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">创作方法</span>
+        <h2 id="createTitle">从小舞开始c斗罗的四种写法</h2>
+        <p>知道角色好，和能把角色写活，是两件事。下面这些方法围绕她的性格、关系与情境展开，可直接用于短篇、长连载或图文同人。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>写法一 · 以动作带情绪</h3>
+          <p>她不是爱长篇剖白的类型。想表达担心，就写她把速度放慢半拍；想表达生气，就写她不再接话而是直接动手。动作先行，情绪自然浮上来，人物也不容易失真。</p>
+        </article>
+        <article class="card">
+          <h3>写法二 · 用关系定义性格</h3>
+          <p>面对不同的人，她呈现的面貌不同：在伙伴面前是跳脱的，在长辈面前是收敛的，在同类面前是警惕又柔软的。把同一件事放进三种关系里重写一遍，角色立刻立体。</p>
+        </article>
+        <article class="card">
+          <h3>写法三 · 把秘密当节奏器</h3>
+          <p>她的身份是天然悬念。不必一次性揭开，可以让她在关键选择前短暂停顿，让读者感到“她有事没说”。悬念不是猜谜，而是让每一次靠近都更有分量。</p>
+        </article>
+        <article class="card">
+          <h3>写法四 · 留一条日常支线</h3>
+          <p>大场面之外，给她一顿饭、一次赶路、一场无意义的玩笑。日常里的小动作最能补完角色，也让后面的离别或重逢有了对照物，情绪因此可信。</p>
+        </article>
+      </div>
+      <div class="two-col" style="margin-top:2rem">
+        <div>
+          <h3 style="color:var(--main-deep);margin-bottom:.8rem">一份可直接照做的写作清单</h3>
+          <ul class="checklist">
+            <li>开场三句内出现一个具体动作，而不是形容词堆叠。</li>
+            <li>每段对话至少有一句是“答非所问”，人物才像真人。</li>
+            <li>战斗段落控制在短句，情绪段落允许一个长句释放。</li>
+            <li>每个场景结尾留一个未解决的问题，推动读者继续读。</li>
+            <li>涉及世界观设定时，用角色的误解来交代，比旁白自然。</li>
+          </ul>
+        </div>
+        <div>
+          <h3 style="color:var(--main-deep);margin-bottom:.8rem">发布与分享</h3>
+          <p>写完之后，标题尽量把“小舞”与具体情境绑定，例如“星斗夜色里的那句答非所问”，比空泛的“随笔一则”更容易被同好找到。</p>
+          <p>配图优先选择与情节气质相近的意象图，避免直接使用未经授权的原作素材。发布前自查一次人物称呼与时间线，读者的信任就是这样一点点攒起来的。</p>
+          <div style="display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem">
+            <button class="btn btn-primary btn-sm" id="copyLink" type="button">复制本页链接</button>
+            <button class="btn btn-line btn-sm" id="shareBtn" type="button">分享给同好</button>
+            <button class="btn btn-line btn-sm" id="submitBtn" type="button">投稿入口</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见疑问</span>
+        <h2 id="faqTitle">关于从小舞开始c斗罗，读者常问的几件事</h2>
+        <p>点击问题即可展开。这里集中回答阅读顺序、创作边界与素材使用上的疑问。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">“从小舞开始c斗罗”适合先读什么？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>建议先补完与角色直接相关的成长段落，再回头补世界观设定。人物动机清楚后，魂师等级、势力格局这些硬信息会更容易记住，也不容易读乱。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">写同人时最容易踩的坑是什么？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>最常见的是把角色写成只会喊口号的工具人。解决办法是给她一个与主线无关的小愿望，让角色先成为一个“人”，再成为剧情零件。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">战斗描写如何避免流水账？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>把一场战斗拆成三次选择：第一次试探、第二次冒险、第三次承担后果。每次选择都暴露一点性格，过程就不会只剩下招式名称的排列。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面里的图片可以商用吗？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>页面引用的第三方图片仅用于氛围示意，版权归原权利人所有。若用于商业项目，请替换为自有素材或已获授权的资源，并保留署名信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">内容会持续更新吗？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>会。我们按季度补充名场面索引与创作方法，最近一次整理时间为 2026 年 12 月。欢迎通过投稿入口提交你的解读方向。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>从小舞开始c斗罗</h4>
+        <p style="max-width:26rem">一个以角色为入口的斗罗大陆解读与同人创作参考站。我们把复杂的世界观拆成可读的片段，也把每一个想动笔的人接住。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#intro">角色起点</a></li>
+          <li><a href="#growth">成长脉络</a></li>
+          <li><a href="#scenes">名场面</a></li>
+          <li><a href="#create">创作方法</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关主题</h4>
+        <ul>
+          <li><a href="#growth">斗罗大陆小舞解读</a></li>
+          <li><a href="#create">斗罗同人创作指南</a></li>
+          <li><a href="#scenes">柔骨兔战斗风格</a></li>
+          <li><a href="#faq">角色与世界观问答</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 星岚斗罗研习社 · 内容为角色解读与创作参考</span>
+      <span>从小舞开始c斗罗 · 更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <div class="close-row">
+      <button class="btn btn-solid btn-sm" id="modalOk" type="button">知道了</button>
+      <button class="btn btn-line btn-sm" id="modalCancel" type="button">关闭</button>
+    </div>
+  </div>
+</div>
+
+<button class="top-btn" id="topBtn" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('navMain');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕':'☰';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent='☰';
+    }
+  });
+
+  /* 回到顶部 */
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){topBtn.classList.add('show');}else{topBtn.classList.remove('show');}
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.likeBtn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var b=btn.querySelector('b');
+      var n=parseInt(b.textContent,10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        b.textContent=n-1;
+        btn.innerHTML='♡ 喜欢 <b>'+(n-1)+'</b>';
+        showToast('已取消喜欢');
+      }else{
+        btn.classList.add('liked');
+        btn.innerHTML='♥ 已喜欢 <b>'+(n+1)+'</b>';
+        showToast('已加入喜欢');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.saveBtn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent='☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent='★ 已收藏';
+        showToast('已收藏这段参考');
+      }
+    });
+  });
+
+  /* 名场面标签筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('.scene-card');
+  var noResult=document.getElementById('noResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var tag=chip.getAttribute('data-tag');
+      var visible=0;
+      cards.forEach(function(card){
+        var tags=(card.getAttribute('data-tag')||'').split(' ');
+        var show=(tag==='all'||tags.indexOf(tag)!==-1);
+        card.style.display=show?'':'none';
+        if(show)visible++;
+      });
+      noResult.classList.toggle('show',visible===0);
+    });
+  });
+
+  /* 站内搜索过滤 */
+  var searchForm=document.getElementById('searchForm');
+  var searchInput=document.getElementById('siteSearch');
+  function doSearch(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    if(!q){showToast('请输入关键词，如：小舞、战斗、创作');return;}
+    var hit=0;
+    cards.forEach(function(card){
+      var text=card.textContent.toLowerCase();
+      var show=text.indexOf(q)!==-1;
+      card.style.display=show?'':'none';
+      if(show)hit++;
+    });
+    chips.forEach(function(c){c.classList.remove('active');});
+    if(hit>0){
+      document.querySelector('.chip[data-tag="all"]').classList.add('active');
+      showToast('找到 '+hit+' 条与“'+searchInput.value.trim()+'”相关的名场面');
+      document.getElementById('scenes').scrollIntoView({behavior:'smooth'});
+    }else{
+      chips.forEach(function(c){if(c.getAttribute('data-tag')==='all')c.classList.add('active');});
+      cards.forEach(function(card){card.style.display='';});
+      showToast('未找到相关内容，已为你展示全部名场面');
+    }
+    noResult.classList.remove('show');
+  }
+  searchForm.addEventListener('submit',function(e){e.preventDefault();doSearch();});
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?(a.scrollHeight+'px'):'0px';
+    });
+  });
+
+  /* 弹窗 */
+  var overlay=document.getElementById('overlay');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalText=document.getElementById('modalText');
+  function openModal(title,text){
+    modalTitle.textContent=title;
+    modalText.textContent=text;
+    overlay.classList.add('show');
+  }
+  function closeModal(){overlay.classList.remove('show');}
+  document.getElementById('modalOk').addEventListener('click',closeModal);
+  document.getElementById('modalCancel').addEventListener('click',closeModal);
+  overlay.addEventListener('click',function(e){if(e.target===overlay)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，去分享给同好吧');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var tmp=document.createElement('textarea');
+      tmp.value=url;document.body.appendChild(tmp);tmp.select();
+      try{document.execCommand('copy');showToast('链接已复制');}catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(tmp);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,text:'从角色出发读懂斗罗大陆',url:window.location.href})
+        .then(function(){showToast('分享成功');})
+        .catch(function(){showToast('已取消分享');});
+    }else{
+      openModal('分享提示','当前浏览器暂不支持一键分享。你可以复制本页链接，或直接分享给熟悉斗罗大陆的朋友，一起从角色聊起。');
+    }
+  });
+
+  /* 投稿入口 */
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    openModal('投稿入口','欢迎投稿你的角色解读与同人片段。请附上作品标题、约两百字的内容简介，以及你希望投递的栏目方向，我们会在收到后一周内回复。');
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"从小舞开始c斗罗",
+  "alternateName":"斗罗大陆小舞角色解读站",
+  "url":"https://example.com/",
+  "description":"从小舞开始c斗罗，解读斗罗大陆小舞的角色魅力、成长线与同人创作方法。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"星岚斗罗研习社"
+  },
+  "about":[
+    {"@type":"Thing","name":"斗罗大陆小舞"},
+    {"@type":"Thing","name":"斗罗同人创作"},
+    {"@type":"Thing","name":"斗罗角色解析"}
+  ],
+  "dateModified":"2026-12-03"
+}
+</script>
+</body>
+</html>
